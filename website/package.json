@@ -38,8 +38,8 @@
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "@stellar/prettier-config": "^1.2.0",
-    "prettier": "^3.9.9",
-    "typescript": "7.0.2"
+    "prettier": "^3.10.3",
+    "typescript": "7.1.2"
   },
   "overrides": {
     "serialize-javascript": "^7.0.3"
